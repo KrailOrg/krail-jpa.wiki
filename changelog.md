@@ -6,6 +6,7 @@
 
 ## Summary
 
+- Disable mergeToMaster (not required)
 - kaytee-plugin to 0.18.10.0, removed Kotlin plugin
 - Updated kaytee-plugin to 0.18.9.0
 - Version to 0.12.0.0, to align with version policy in Readme
@@ -15,6 +16,11 @@
    None
 
 ## Detail
+
+Disable mergeToMaster (not required)
+
+
+---
 
 kaytee-plugin to 0.18.10.0, removed Kotlin plugin
 
