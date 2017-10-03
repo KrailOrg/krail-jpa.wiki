@@ -2,14 +2,13 @@
 # Change Log for krail-jpa
 
 
-# [0.13.0.0-v7compat+1](https://github.com/davidsowerby/krail-jpa/tree/) (2017-10-03)
+# [0.12.0.0](https://github.com/davidsowerby/krail-jpa/tree/) (2017-10-03)
 
 ## Summary
 
-- Updatedrelease notes, diabld merge to master (not required)
-- version to 0.13.0.0 in line with krail.  Kotlin plugin removed. Kaytee plugin updated
-- Updated version
-- All tests green using vaadin 7 compatibility imports
+- kaytee-plugin to 0.18.10.0, removed Kotlin plugin
+- Updated kaytee-plugin to 0.18.9.0
+- Version to 0.12.0.0, to align with version policy in Readme
 
 
 ## Issues closed
@@ -17,25 +16,17 @@
 
 ## Detail
 
-Updatedrelease notes, diabld merge to master (not required)
+kaytee-plugin to 0.18.10.0, removed Kotlin plugin
 
 
 ---
 
-version to 0.13.0.0 in line with krail.  Kotlin plugin removed. Kaytee plugin updated
+Updated kaytee-plugin to 0.18.9.0
 
 
 ---
 
-Updated version
-
-
----
-
-All tests green using vaadin 7 compatibility imports
-
-- JPAContainer 4.0.0
-- krail 0.11.0.0.x.x
+Version to 0.12.0.0, to align with version policy in Readme
 
 
 ---
