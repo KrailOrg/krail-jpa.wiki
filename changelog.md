@@ -2,14 +2,64 @@
 # Change Log for krail-jpa
 
 
-# [0.12.0.0](https://github.com/davidsowerby/krail-jpa/tree/) (2017-10-03)
+# [0.14.0.0](https://github.com/davidsowerby/krail-jpa/tree/) (2018-01-14)
 
 ## Summary
 
-- Disable mergeToMaster (not required)
-- kaytee-plugin to 0.18.10.0, removed Kotlin plugin
-- Updated kaytee-plugin to 0.18.9.0
-- Version to 0.12.0.0, to align with version policy in Readme
+- Removed JPAContainer from build.gradle
+- See [35](https://github.com/davidsowerby/krail-jpa/issues/35) Workaround for missing property - provide a Bintray API key (dummy will suffice), in gradle.properties
+- Removed all references to ContainerProvider, no longer required since Krail upgrade to Vaadin 8
+- Updated to latest option-api and config-api
+- version to 0.14.0.0
+
+
+## Issues closed
+
+### Tasks
+- [9](https://github.com/davidsowerby/krail-jpa/issues/9) JpaContainerProvider should support other EntityProviders
+ 
+
+
+## Detail
+
+Removed JPAContainer from build.gradle
+
+
+---
+
+See [35](https://github.com/davidsowerby/krail-jpa/issues/35) Workaround for missing property - provide a Bintray API key (dummy will suffice), in gradle.properties
+
+Note added to Readme under **Build**
+
+
+---
+
+Removed all references to ContainerProvider, no longer required since Krail upgrade to Vaadin 8
+
+Fix [9](https://github.com/davidsowerby/krail-jpa/issues/9) No longer relevant
+
+
+---
+
+Updated to latest option-api and config-api
+
+
+---
+
+version to 0.14.0.0
+
+
+---
+---
+
+# [0.13.0.0-v7compat+1](https://github.com/davidsowerby/krail-jpa/tree/0.13.0.0-v7compat+1) (2017-10-03)
+
+## Summary
+
+- Updatedrelease notes, diabld merge to master (not required)
+- version to 0.13.0.0 in line with krail.  Kotlin plugin removed. Kaytee plugin updated
+- Updated version
+- All tests green using vaadin 7 compatibility imports
 
 
 ## Issues closed
@@ -17,22 +67,25 @@
 
 ## Detail
 
-Disable mergeToMaster (not required)
+Updatedrelease notes, diabld merge to master (not required)
 
 
 ---
 
-kaytee-plugin to 0.18.10.0, removed Kotlin plugin
+version to 0.13.0.0 in line with krail.  Kotlin plugin removed. Kaytee plugin updated
 
 
 ---
 
-Updated kaytee-plugin to 0.18.9.0
+Updated version
 
 
 ---
 
-Version to 0.12.0.0, to align with version policy in Readme
+All tests green using vaadin 7 compatibility imports
+
+- JPAContainer 4.0.0
+- krail 0.11.0.0.x.x
 
 
 ---
@@ -753,123 +806,6 @@ dryRun=true by default (set by krail-master), unless overridden by individual pr
 ---
 
 Update README.md
-
----
----
-
-# [0.8.7](https://github.com/davidsowerby/krail-jpa/tree/0.8.7) (2015-04-20)
-
-## Summary
-
-- Released, see tag for version
-- Generated Release Notes
-- Updated version information
-- Refactoring
-- Merge branch 'fix-jpa#2' into develop
-- Fix [5](https://github.com/davidsowerby/krail-jpa/issues/5) Fix#1 Implementation of DAOs and persistence for Option
-- Fix [2](https://github.com/davidsowerby/krail-jpa/issues/2) DAO implementation for I18N patterns
-- Fix [5](https://github.com/davidsowerby/krail-jpa/issues/5) Fix#1 Implementation of DAOs and persistence for Option
-- Dao constracuted, starting tests
-- Fix [5](https://github.com/davidsowerby/krail-jpa/issues/5) Support for multiple persistence units and DAOs
-- Corrected version (bug davidsowerby/q3c-gradle#28)
-- Released, see tag for version
-- Release Notes updates
-- Release notes and version.properties generated
-
-
-## Issues closed
-
-### Tasks
-- [2](https://github.com/davidsowerby/krail-jpa/issues/2) Persistence for I18N
-- [5](https://github.com/davidsowerby/krail-jpa/issues/5) DAO implementations for multiple persistent units
- 
-
-
-## Detail
-
-Released, see tag for version
-
----
-
-Generated Release Notes
-
-
----
-
-Updated version information
-
-
----
-
-Refactoring
-
-BaseJpaPatternDao renamed DefaultJpaPatternDao to be consistent with the rest of Krail.  PersistenceUnitModule made public.
-
-
----
-
-Merge branch 'fix-jpa#2' into develop
-
-Conflicts:
-	src/test/java/uk/q3c/krail/persist/jpa/TestJpaModule.java
-	src/test/resources/META-INF/persistence.xml
-
-
----
-
-Fix [5](https://github.com/davidsowerby/krail-jpa/issues/5) Fix#1 Implementation of DAOs and persistence for Option
-
-onami-persist uses Guice Private Modules to enable the use of multiple persistence units.  However, many of its classes are inaccessible for modification, and this prevented binding DAOs through the same mechanism (which would be required of course to ensure that DAOs were pointing at the correct source).  This would not be an issue for Entity-specific DAOs, but precluded the use of generic DOAs.  Onami-persist has therefore been imported as source and modified slightly.  (see Onami notes.md for some detail).
-
-Option is now persistable
-
-
----
-
-Fix [2](https://github.com/davidsowerby/krail-jpa/issues/2) DAO implementation for I18N patterns
-Also amended the handling of additional bindings in PersistenceUnitModule, via configuration, so that they are correctly bound, annotated and exposed.  This removed the need to sub-class the Option and Pattern DAOs with annotated constructor parameters.
-
-
----
-
-Fix [5](https://github.com/davidsowerby/krail-jpa/issues/5) Fix#1 Implementation of DAOs and persistence for Option
-
-onami-persist uses Guice Private Modules to enable the use of multiple persistence units.  However, many of its classes are inaccessible for modification, and this prevented binding DAOs through the same mechanism (which would be required of course to ensure that DAOs were pointing at the correct source).  This would not be an issue for Entity-specific DAOs, but precluded the use of generic DOAs.  Onami-persist has therefore been imported as source and modified slightly.  (see Onami notes.md for some detail).
-
-Option is now persistable
-
-
----
-
-Dao constracuted, starting tests
-
-
----
-
-Fix [5](https://github.com/davidsowerby/krail-jpa/issues/5) Support for multiple persistence units and DAOs
-
-Apache Onami persist already provides support for multiple persistence units, but makes it difficult to provide generic DAOs linked to the annotations which identify the different PUs.  This is because the binding to annotations is done in a PrivateModule.  The Onami notes.md file provides a brief description of the changes made to the original code.
-
-  The implementations provided by this change enable the use of multiple PUs, and provide generic DAOs to support them.  The base of an entity specific DAO is also provided
-
-
----
-
-Corrected version (bug davidsowerby/q3c-gradle#28)
-
-
----
-
-Released, see tag for version
-
----
-
-Release Notes updates
-
-
----
-
-Release notes and version.properties generated
 
 ---
 ---
