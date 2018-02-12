@@ -2,10 +2,12 @@
 # Change Log for krail-jpa
 
 
-# [0.14.0.0](https://github.com/davidsowerby/krail-jpa/tree/) (2018-01-14)
+# [0.14.0.0](https://github.com/davidsowerby/krail-jpa/tree/) (2018-02-12)
 
 ## Summary
 
+- Finalised build.gradle
+- Some tests @ignored to allow release at 0.14.0.0.  Readme declares this library out of support
 - Removed JPAContainer from build.gradle
 - See [35](https://github.com/davidsowerby/krail-jpa/issues/35) Workaround for missing property - provide a Bintray API key (dummy will suffice), in gradle.properties
 - Removed all references to ContainerProvider, no longer required since Krail upgrade to Vaadin 8
@@ -21,6 +23,16 @@
 
 
 ## Detail
+
+Finalised build.gradle
+
+
+---
+
+Some tests @ignored to allow release at 0.14.0.0.  Readme declares this library out of support
+
+
+---
 
 Removed JPAContainer from build.gradle
 
