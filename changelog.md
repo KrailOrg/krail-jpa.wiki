@@ -2,7 +2,25 @@
 # Change Log for krail-jpa
 
 
-# [0.14.0.0](https://github.com/davidsowerby/krail-jpa/tree/) (2018-02-12)
+# [0.14.1.0](https://github.com/davidsowerby/krail-jpa/tree/) (2018-02-12)
+
+## Summary
+
+- Updated version - 0.14.0.0 had already been released
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated version - 0.14.0.0 had already been released
+
+
+---
+---
+
+# [0.14.0.0](https://github.com/davidsowerby/krail-jpa/tree/0.14.0.0) (2018-02-12)
 
 ## Summary
 
@@ -777,47 +795,6 @@ Version info updated
 
 OptionKey includes default value, OptionPopup introduced
 
-
----
----
-
-# [0.8.8](https://github.com/davidsowerby/krail-jpa/tree/0.8.8) (2015-05-19)
-
-## Summary
-
-- Released at version 0.8.8
-- Release notes and version.properties generated
-- Updated version info
-- Bintray upload changes
-- Update README.md
-
-
-## Issues closed
-   None
-
-## Detail
-
-Released at version 0.8.8
-
----
-
-Release notes and version.properties generated
-
----
-
-Updated version info
-
-
----
-
-Bintray upload changes
-
-dryRun=true by default (set by krail-master), unless overridden by individual projects
-
-
----
-
-Update README.md
 
 ---
 ---
