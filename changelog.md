@@ -2,7 +2,53 @@
 # Change Log for krail-jpa
 
 
-# [0.14.1.0](https://github.com/davidsowerby/krail-jpa/tree/) (2018-02-12)
+# [0.15.0.0](https://github.com/davidsowerby/krail-jpa/tree/) (2018-04-09)
+
+## Summary
+
+- Updated version
+- Updated option-api and service-api
+- corrected version
+- Fix [35](https://github.com/KrailOrg/krail-jpa/issues/35) Updated kaytee-plugin to remove the need for bintray property
+
+
+## Issues closed
+
+### Fixes
+- [35](https://github.com/KrailOrg/krail-jpa/issues/35) Build fails on clean checkout
+ 
+
+### Tasks
+- [34](https://github.com/KrailOrg/krail-jpa/issues/34) Add Gradle wrapper
+ 
+
+
+## Detail
+
+Updated version
+
+
+---
+
+Updated option-api and service-api
+
+
+---
+
+corrected version
+
+
+---
+
+Fix [35](https://github.com/KrailOrg/krail-jpa/issues/35) Updated kaytee-plugin to remove the need for bintray property
+
+Also fix [34](https://github.com/KrailOrg/krail-jpa/issues/34) - wrapper had been added earlier
+
+
+---
+---
+
+# [0.14.1.0](https://github.com/davidsowerby/krail-jpa/tree/0.14.1.0) (2018-02-12)
 
 ## Summary
 
@@ -27,7 +73,7 @@ Updated version - 0.14.0.0 had already been released
 - Finalised build.gradle
 - Some tests @ignored to allow release at 0.14.0.0.  Readme declares this library out of support
 - Removed JPAContainer from build.gradle
-- See [35](https://github.com/davidsowerby/krail-jpa/issues/35) Workaround for missing property - provide a Bintray API key (dummy will suffice), in gradle.properties
+- See [35](https://github.com/KrailOrg/krail-jpa/issues/35) Workaround for missing property - provide a Bintray API key (dummy will suffice), in gradle.properties
 - Removed all references to ContainerProvider, no longer required since Krail upgrade to Vaadin 8
 - Updated to latest option-api and config-api
 - version to 0.14.0.0
@@ -36,7 +82,7 @@ Updated version - 0.14.0.0 had already been released
 ## Issues closed
 
 ### Tasks
-- [9](https://github.com/davidsowerby/krail-jpa/issues/9) JpaContainerProvider should support other EntityProviders
+- [9](https://github.com/KrailOrg/krail-jpa/issues/9) JpaContainerProvider should support other EntityProviders
  
 
 
@@ -57,7 +103,7 @@ Removed JPAContainer from build.gradle
 
 ---
 
-See [35](https://github.com/davidsowerby/krail-jpa/issues/35) Workaround for missing property - provide a Bintray API key (dummy will suffice), in gradle.properties
+See [35](https://github.com/KrailOrg/krail-jpa/issues/35) Workaround for missing property - provide a Bintray API key (dummy will suffice), in gradle.properties
 
 Note added to Readme under **Build**
 
@@ -66,7 +112,7 @@ Note added to Readme under **Build**
 
 Removed all references to ContainerProvider, no longer required since Krail upgrade to Vaadin 8
 
-Fix [9](https://github.com/davidsowerby/krail-jpa/issues/9) No longer relevant
+Fix [9](https://github.com/KrailOrg/krail-jpa/issues/9) No longer relevant
 
 
 ---
@@ -245,7 +291,7 @@ Krail to 0.910.1
 
 ## Summary
 
-- Fix [27](https://github.com/davidsowerby/krail-jpa/issues/27) MycilaTestRunner replaced.  Also Fix [26](https://github.com/davidsowerby/krail-jpa/issues/26) update EclipseLink
+- Fix [27](https://github.com/KrailOrg/krail-jpa/issues/27) MycilaTestRunner replaced.  Also Fix [26](https://github.com/KrailOrg/krail-jpa/issues/26) update EclipseLink
 - removve iml
 - remove iml file from Git
 - gitignore corrected
@@ -254,20 +300,20 @@ Krail to 0.910.1
 ## Issues closed
 
 ### Quality
-- [27](https://github.com/davidsowerby/krail-jpa/issues/27) replace MycilaTestRunner with MockitoTestrunner
+- [27](https://github.com/KrailOrg/krail-jpa/issues/27) replace MycilaTestRunner with MockitoTestrunner
  
 
 ### Tasks
-- [21](https://github.com/davidsowerby/krail-jpa/issues/21) Eclipselink 2.6.2
-- [26](https://github.com/davidsowerby/krail-jpa/issues/26) org.eclipse.persistence:eclipselink 2.6.3
+- [21](https://github.com/KrailOrg/krail-jpa/issues/21) Eclipselink 2.6.2
+- [26](https://github.com/KrailOrg/krail-jpa/issues/26) org.eclipse.persistence:eclipselink 2.6.3
  
 
 
 ## Detail
 
-Fix [27](https://github.com/davidsowerby/krail-jpa/issues/27) MycilaTestRunner replaced.  Also Fix [26](https://github.com/davidsowerby/krail-jpa/issues/26) update EclipseLink
+Fix [27](https://github.com/KrailOrg/krail-jpa/issues/27) MycilaTestRunner replaced.  Also Fix [26](https://github.com/KrailOrg/krail-jpa/issues/26) update EclipseLink
 
-Also Fix [21](https://github.com/davidsowerby/krail-jpa/issues/21) is older version than [26](https://github.com/davidsowerby/krail-jpa/issues/26)
+Also Fix [21](https://github.com/KrailOrg/krail-jpa/issues/21) is older version than [26](https://github.com/KrailOrg/krail-jpa/issues/26)
 
 
 ---
@@ -296,21 +342,21 @@ gitignore corrected
 - Released at version 0.9.3
 - update version info
 - Merge remote-tracking branch 'origin/develop' into develop
-- Fix [24](https://github.com/davidsowerby/krail-jpa/issues/24) Separated from master and prepared  for Travis and Coveralls
-- Fix [24](https://github.com/davidsowerby/krail-jpa/issues/24) Separated from master and prepared  for Travis and Coveralls
-- See [513](https://github.com/davidsowerby/krail/issues/513) core.guice done
-- See [513](https://github.com/davidsowerby/krail/issues/513) core.config done
-- Fix [23](https://github.com/davidsowerby/krail-jpa/issues/23) Hardcoded version
+- Fix [24](https://github.com/KrailOrg/krail-jpa/issues/24) Separated from master and prepared  for Travis and Coveralls
+- Fix [24](https://github.com/KrailOrg/krail-jpa/issues/24) Separated from master and prepared  for Travis and Coveralls
+- See [513](https://github.com/KrailOrg/krail/issues/513) core.guice done
+- See [513](https://github.com/KrailOrg/krail/issues/513) core.config done
+- Fix [23](https://github.com/KrailOrg/krail-jpa/issues/23) Hardcoded version
 
 
 ## Issues closed
 
 ### Fixes
-- [23](https://github.com/davidsowerby/krail-jpa/issues/23) build.gradle has hardcoded version
+- [23](https://github.com/KrailOrg/krail-jpa/issues/23) build.gradle has hardcoded version
  
 
 ### Tasks
-- [24](https://github.com/davidsowerby/krail-jpa/issues/24) Travis & Coveralls
+- [24](https://github.com/KrailOrg/krail-jpa/issues/24) Travis & Coveralls
  
 
 
@@ -338,32 +384,32 @@ Conflicts:
 
 ---
 
-Fix [24](https://github.com/davidsowerby/krail-jpa/issues/24) Separated from master and prepared  for Travis and Coveralls
+Fix [24](https://github.com/KrailOrg/krail-jpa/issues/24) Separated from master and prepared  for Travis and Coveralls
 
 All steps completed
 
 
 ---
 
-Fix [24](https://github.com/davidsowerby/krail-jpa/issues/24) Separated from master and prepared  for Travis and Coveralls
+Fix [24](https://github.com/KrailOrg/krail-jpa/issues/24) Separated from master and prepared  for Travis and Coveralls
 
 All steps completed
 
 
 ---
 
-See [513](https://github.com/davidsowerby/krail/issues/513) core.guice done
+See [513](https://github.com/KrailOrg/krail/issues/513) core.guice done
 Corrected package path in groovy folder - had missed out uk.q3c.krail from front of 'core'
 
 
 ---
 
-See [513](https://github.com/davidsowerby/krail/issues/513) core.config done
+See [513](https://github.com/KrailOrg/krail/issues/513) core.config done
 
 
 ---
 
-Fix [23](https://github.com/davidsowerby/krail-jpa/issues/23) Hardcoded version
+Fix [23](https://github.com/KrailOrg/krail-jpa/issues/23) Hardcoded version
 
 Replaced by read from file
 
@@ -380,32 +426,32 @@ Replaced by read from file
 - Version files updated
 - #Fix 22 Cast solves compile error
 - [36](https://github.com/davidsowerby/krail-master/issues/36) rename build file
-- [499](https://github.com/davidsowerby/krail/issues/499) krail-testUtil merged back into core
-- [509](https://github.com/davidsowerby/krail/issues/509) Reduced duplication of Option handling
-- See [503](https://github.com/davidsowerby/krail/issues/503) OptionDao updated to encompass OptionList conversion
-- Fix [20](https://github.com/davidsowerby/krail-jpa/issues/20) Missing @Transactionals
-- Fix [19](https://github.com/davidsowerby/krail-jpa/issues/19) OptionDaoTest sub-class of core
+- [499](https://github.com/KrailOrg/krail/issues/499) krail-testUtil merged back into core
+- [509](https://github.com/KrailOrg/krail/issues/509) Reduced duplication of Option handling
+- See [503](https://github.com/KrailOrg/krail/issues/503) OptionDao updated to encompass OptionList conversion
+- Fix [20](https://github.com/KrailOrg/krail-jpa/issues/20) Missing @Transactionals
+- Fix [19](https://github.com/KrailOrg/krail-jpa/issues/19) OptionDaoTest sub-class of core
 - Fix #508 restructured packages
-- [507](https://github.com/davidsowerby/krail/issues/507) OptionCacheKey is generic
-- Fix [18](https://github.com/davidsowerby/krail-jpa/issues/18) SQLInjection vulnerability cleared
-- [340](https://github.com/davidsowerby/krail/issues/340) FindBugs analysis complete
-- Changes to Service related to [244](https://github.com/davidsowerby/krail/issues/244)
+- [507](https://github.com/KrailOrg/krail/issues/507) OptionCacheKey is generic
+- Fix [18](https://github.com/KrailOrg/krail-jpa/issues/18) SQLInjection vulnerability cleared
+- [340](https://github.com/KrailOrg/krail/issues/340) FindBugs analysis complete
+- Changes to Service related to [244](https://github.com/KrailOrg/krail/issues/244)
 - using MockService based on AbstractService, Executor tests green
 
 
 ## Issues closed
 
 ### Fixes
-- [18](https://github.com/davidsowerby/krail-jpa/issues/18)  query is potentially vulnerable SQL/JPQL injection
-- [20](https://github.com/davidsowerby/krail-jpa/issues/20) UnitOfWork not started errors
+- [18](https://github.com/KrailOrg/krail-jpa/issues/18)  query is potentially vulnerable SQL/JPQL injection
+- [20](https://github.com/KrailOrg/krail-jpa/issues/20) UnitOfWork not started errors
  
 
 ### Quality
-- [19](https://github.com/davidsowerby/krail-jpa/issues/19) Use the same OptionDao test as Krail core
+- [19](https://github.com/KrailOrg/krail-jpa/issues/19) Use the same OptionDao test as Krail core
  
 
 ### Tasks
-- [19](https://github.com/davidsowerby/krail-jpa/issues/19) Use the same OptionDao test as Krail core
+- [19](https://github.com/KrailOrg/krail-jpa/issues/19) Use the same OptionDao test as Krail core
  
 
 
@@ -437,36 +483,36 @@ reverted to 'build.gradle' to enable Travis
 
 ---
 
-[499](https://github.com/davidsowerby/krail/issues/499) krail-testUtil merged back into core
+[499](https://github.com/KrailOrg/krail/issues/499) krail-testUtil merged back into core
 
 
 ---
 
-[509](https://github.com/davidsowerby/krail/issues/509) Reduced duplication of Option handling
+[509](https://github.com/KrailOrg/krail/issues/509) Reduced duplication of Option handling
 
 JpaOptionDao is now JpaOptionDao delegate.  This removes duplicated logic, and also enables OptionDao tests to be inherited.
 
 
 ---
 
-See [503](https://github.com/davidsowerby/krail/issues/503) OptionDao updated to encompass OptionList conversion
+See [503](https://github.com/KrailOrg/krail/issues/503) OptionDao updated to encompass OptionList conversion
 
 OptionDaoTest inherits from core to ensure consistent tests
 
 
 ---
 
-Fix [20](https://github.com/davidsowerby/krail-jpa/issues/20) Missing @Transactionals
+Fix [20](https://github.com/KrailOrg/krail-jpa/issues/20) Missing @Transactionals
 
 Causing UnitOfWork to report that it wasn't started
 
 
 ---
 
-Fix [19](https://github.com/davidsowerby/krail-jpa/issues/19) OptionDaoTest sub-class of core
+Fix [19](https://github.com/KrailOrg/krail-jpa/issues/19) OptionDaoTest sub-class of core
 
 Tests for InMemoryOptionDao and JpaOptionDao now identical.
-Refactoring changes in the core, see [460](https://github.com/davidsowerby/krail/issues/460)
+Refactoring changes in the core, see [460](https://github.com/KrailOrg/krail/issues/460)
 
 
 ---
@@ -476,26 +522,26 @@ Fix #508 restructured packages
 
 ---
 
-[507](https://github.com/davidsowerby/krail/issues/507) OptionCacheKey is generic
+[507](https://github.com/KrailOrg/krail/issues/507) OptionCacheKey is generic
 
 
 ---
 
-Fix [18](https://github.com/davidsowerby/krail-jpa/issues/18) SQLInjection vulnerability cleared
+Fix [18](https://github.com/KrailOrg/krail-jpa/issues/18) SQLInjection vulnerability cleared
 
 Pattern and Option DAOs re-written to a common key-value base class.  Using composite primary key in place of surrogate key.
 
 
 ---
 
-[340](https://github.com/davidsowerby/krail/issues/340) FindBugs analysis complete
+[340](https://github.com/KrailOrg/krail/issues/340) FindBugs analysis complete
 
-SQL injection still to fix under [18](https://github.com/davidsowerby/krail-jpa/issues/18)
+SQL injection still to fix under [18](https://github.com/KrailOrg/krail-jpa/issues/18)
 
 
 ---
 
-Changes to Service related to [244](https://github.com/davidsowerby/krail/issues/244)
+Changes to Service related to [244](https://github.com/KrailOrg/krail/issues/244)
 
 
 ---
@@ -514,9 +560,9 @@ using MockService based on AbstractService, Executor tests green
 - Release notes and version.properties generated
 - Updated version and version description
 - EventBus tutorial complete.
-- [480](https://github.com/davidsowerby/krail/issues/480) Change to Services
-- see [240](https://github.com/davidsowerby/krail/issues/240) Services redesigned
-- See [468](https://github.com/davidsowerby/krail/issues/468) Merged AbstractServiceI18N and AbstractService
+- [480](https://github.com/KrailOrg/krail/issues/480) Change to Services
+- see [240](https://github.com/KrailOrg/krail/issues/240) Services redesigned
+- See [468](https://github.com/KrailOrg/krail/issues/468) Merged AbstractServiceI18N and AbstractService
 
 
 ## Issues closed
@@ -544,19 +590,19 @@ Plus minor Tutorial amends
 
 ---
 
-[480](https://github.com/davidsowerby/krail/issues/480) Change to Services
+[480](https://github.com/KrailOrg/krail/issues/480) Change to Services
 
 Services and tests updated
 
 
 ---
 
-see [240](https://github.com/davidsowerby/krail/issues/240) Services redesigned
+see [240](https://github.com/KrailOrg/krail/issues/240) Services redesigned
 
 
 ---
 
-See [468](https://github.com/davidsowerby/krail/issues/468) Merged AbstractServiceI18N and AbstractService
+See [468](https://github.com/KrailOrg/krail/issues/468) Merged AbstractServiceI18N and AbstractService
 
 
 ---
@@ -571,12 +617,12 @@ See [468](https://github.com/davidsowerby/krail/issues/468) Merged AbstractServi
 - Pre-release - update version descriptions and version properties
 - Option persistence
 - Pre-merge of PatternDao and BundleWriter/Reader
-- See [432](https://github.com/davidsowerby/krail/issues/432) Support for Export Keys
+- See [432](https://github.com/KrailOrg/krail/issues/432) Support for Export Keys
 - Corrected ```BaseJpaDao.tableName()``` to use name from @Entity and not @Table
-- Fix [16](https://github.com/davidsowerby/krail-jpa/issues/16) refactor
-- Fix [7](https://github.com/davidsowerby/krail-jpa/issues/7) Casting to EntityManagerImpl
-- Fix [14](https://github.com/davidsowerby/krail-jpa/issues/14) Pattern persistence separated from Option
-- Fix [12](https://github.com/davidsowerby/krail-jpa/issues/12) OptionJpaDao updating correctly
+- Fix [16](https://github.com/KrailOrg/krail-jpa/issues/16) refactor
+- Fix [7](https://github.com/KrailOrg/krail-jpa/issues/7) Casting to EntityManagerImpl
+- Fix [14](https://github.com/KrailOrg/krail-jpa/issues/14) Pattern persistence separated from Option
+- Fix [12](https://github.com/KrailOrg/krail-jpa/issues/12) OptionJpaDao updating correctly
 - Separated OptionContainer from Pattern
 - OptionView shows active and selected options sources
 - UnitOfWork restarted (when necessary) by EntityManagerProviderOnamiWrapper.
@@ -596,12 +642,12 @@ See [468](https://github.com/davidsowerby/krail/issues/468) Merged AbstractServi
 ## Issues closed
 
 ### Fixes
-- [12](https://github.com/davidsowerby/krail-jpa/issues/12) OptionDao_LongInt not updating correctly
+- [12](https://github.com/KrailOrg/krail-jpa/issues/12) OptionDao_LongInt not updating correctly
  
 
 ### Tasks
-- [14](https://github.com/davidsowerby/krail-jpa/issues/14) Separate persistence for Pattern
-- [16](https://github.com/davidsowerby/krail-jpa/issues/16) refactor uk.q3c.krail.core.user.opt.jpa
+- [14](https://github.com/KrailOrg/krail-jpa/issues/14) Separate persistence for Pattern
+- [16](https://github.com/KrailOrg/krail-jpa/issues/16) refactor uk.q3c.krail.core.user.opt.jpa
  
 
 
@@ -622,7 +668,7 @@ Pre-release - update version descriptions and version properties
 
 Option persistence
 
-Adapted for changes made under [454](https://github.com/davidsowerby/krail/issues/454)
+Adapted for changes made under [454](https://github.com/KrailOrg/krail/issues/454)
 Improved persistence tests for Option
 
 
@@ -633,7 +679,7 @@ Pre-merge of PatternDao and BundleWriter/Reader
 
 ---
 
-See [432](https://github.com/davidsowerby/krail/issues/432) Support for Export Keys
+See [432](https://github.com/KrailOrg/krail/issues/432) Support for Export Keys
 
  BaseJpaDao tableName() renamed entityName(), and corrected, as JPQL uses the entity name
 
@@ -645,28 +691,28 @@ Corrected ```BaseJpaDao.tableName()``` to use name from @Entity and not @Table
 
 ---
 
-Fix [16](https://github.com/davidsowerby/krail-jpa/issues/16) refactor
+Fix [16](https://github.com/KrailOrg/krail-jpa/issues/16) refactor
 
 Refactored all the packages to make them more consistent
 
 
 ---
 
-Fix [7](https://github.com/davidsowerby/krail-jpa/issues/7) Casting to EntityManagerImpl
+Fix [7](https://github.com/KrailOrg/krail-jpa/issues/7) Casting to EntityManagerImpl
 
 Not sure of original cause, but this is no longer a problem.  Workaround removed wherever it had been used
 
 
 ---
 
-Fix [14](https://github.com/davidsowerby/krail-jpa/issues/14) Pattern persistence separated from Option
+Fix [14](https://github.com/KrailOrg/krail-jpa/issues/14) Pattern persistence separated from Option
 
  Changed to principle of sub-classing ```DatabaseBundleReaderBase``` and ```DatabaseBundleWriterBase```, so that the sub-classes can be added to the bundle sources in ```18NModule```
 
 
 ---
 
-Fix [12](https://github.com/davidsowerby/krail-jpa/issues/12) OptionJpaDao updating correctly
+Fix [12](https://github.com/KrailOrg/krail-jpa/issues/12) OptionJpaDao updating correctly
 
 write method was not checking whether OptionCacheKey already exists.  Tests extended
 
@@ -761,40 +807,6 @@ Released at version 0.8.9
 ---
 
 Release notes and version.properties generated
-
----
----
-
-# [0.8.9](https://github.com/davidsowerby/krail-jpa/tree/0.8.9) (2015-06-02)
-
-## Summary
-
-- Released at version 0.8.9
-- Release notes and version.properties generated
-- Version info updated
-- OptionKey includes default value, OptionPopup introduced
-
-
-## Issues closed
-   None
-
-## Detail
-
-Released at version 0.8.9
-
----
-
-Release notes and version.properties generated
-
----
-
-Version info updated
-
-
----
-
-OptionKey includes default value, OptionPopup introduced
-
 
 ---
 ---
